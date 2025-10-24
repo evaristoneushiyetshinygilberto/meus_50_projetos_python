@@ -1,0 +1,17 @@
+"""
+Criação de uma calcldora básica para realizar uma operação 
+Projeto Criado por Evaristo N. Gilberto
+Objetivo: Criar uma calculadora simples que realiza operações 
+matemáticas básicas entre dois números: soma, subtração, multiplicação e divisão
+Passo a passo da lógica:
+1.	Solicitar dois números ao usuário
+2.	Perguntar qual operação ele deseja realizar
+3.	Verificar qual operação foi escolhida usando if
+4.	Executar a operação correspondente
+5.	Exibir o resultado formatado
+"""
+ def calculadora():  # definir uma função chamada calculdora
+
+numero1= float(input("Digite o primeiro número:"))
+numero2= float (input("Digite o segundo número:"))
+operacao=input("Escolha a operação desejada(+,-,*,/) ")
